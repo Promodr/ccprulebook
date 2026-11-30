@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-29T15:05:36+00:00",
+ "generated_at": "2026-11-30T18:25:18+00:00",
  "summary": {
   "sources": 12,
-  "changed": 0,
+  "changed": 1,
   "broken": 3,
-  "healthy": 9
+  "healthy": 8
  },
  "sources": [
   {
@@ -14,168 +14,174 @@
    "label": "LCH Limited Rulebook Index",
    "url": "https://www.lseg.com/en/post-trade/clearing/clearing-resources/rulebooks/lch-limited",
    "method": "published_dates",
-   "checked_at": "2026-11-29T15:05:33+00:00",
+   "checked_at": "2026-11-30T18:25:16+00:00",
    "ok": true,
-   "changed": false,
-   "changes": [],
+   "changed": true,
+   "changes": [
+    {
+     "kind": "updated",
+     "detail": "Section 2D - EquityClear Service (PDF) - date changed to 30 November 2026 (was 28 September 2026)",
+     "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-2d-equityclear-service.pdf"
+    }
+   ],
    "error": "",
    "http": {
     "status": 200,
     "etag": "",
     "last_modified": "",
-    "content_length": 90419,
+    "content_length": 93773,
     "content_type": "text/html",
     "final_url": "https://www.lseg.com/en/post-trade/clearing/clearing-resources/rulebooks/lch-limited"
    },
    "links": [
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/default-rules-2026.pdf",
-     "text": "Default Rules",
+     "text": "Default Rules (PDF)",
      "filename": "default-rules-2026.pdf",
      "date": "10 September 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/digital-services-manual.pdf",
-     "text": "Digital Services Manual",
+     "text": "Digital Services Manual (PDF)",
      "filename": "digital-services-manual.pdf",
      "date": "25 January 2023"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/fcm-procedures.pdf",
-     "text": "FCM Procedures",
+     "text": "FCM Procedures (PDF)",
      "filename": "fcm-procedures.pdf",
      "date": "17 November 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/fcm-product-specific-contract-terms-and-eligibility-criteria-manual.pdf",
-     "text": "FCM Product Specific Contract Terms and Eligibility Criteria Manual",
+     "text": "FCM Product Specific Contract Terms and Eligibility Criteria Manual (PDF)",
      "filename": "fcm-product-specific-contract-terms-and-eligibility-criteria-manual.pdf",
      "date": "17 November 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/fcm-regulations.pdf",
-     "text": "FCM Regulations",
+     "text": "FCM Regulations (PDF)",
      "filename": "fcm-regulations.pdf",
      "date": "17 November 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/general-regulations.pdf",
-     "text": "General Regulations",
+     "text": "General Regulations (PDF)",
      "filename": "general-regulations.pdf",
      "date": "17 November 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/guaranteed-sponsored-clearing-procedures.pdf",
-     "text": "Guaranteed Sponsored Clearing Procedures",
+     "text": "Guaranteed Sponsored Clearing Procedures (PDF)",
      "filename": "guaranteed-sponsored-clearing-procedures.pdf",
      "date": "10 September 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/guaranteed-sponsored-clearing-regulations.pdf",
-     "text": "Guaranteed Sponsored Clearing Regulations",
+     "text": "Guaranteed Sponsored Clearing Regulations (PDF)",
      "filename": "guaranteed-sponsored-clearing-regulations.pdf",
      "date": "10 September 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/lch-sponsored-clearing-regulations.pdf",
-     "text": "Sponsored Clearing Regulations",
+     "text": "Sponsored Clearing Regulations (PDF)",
      "filename": "lch-sponsored-clearing-regulations.pdf",
      "date": "10 September 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/product-specific-contract-terms-and-eligibility-criteria-manual.pdf",
-     "text": "Product Specific Contract Terms and Eligibility Criteria Manual",
+     "text": "Product Specific Contract Terms and Eligibility Criteria Manual (PDF)",
      "filename": "product-specific-contract-terms-and-eligibility-criteria-manual.pdf",
      "date": "17 November 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-1-clearing-member-and-dealer-status.pdf",
-     "text": "Section 1 - Clearing Member and Dealer Status",
+     "text": "Section 1 - Clearing Member and Dealer Status (PDF)",
      "filename": "section-1-clearing-member-and-dealer-status.pdf",
      "date": "17 August 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-2b-repoclear-service.pdf",
-     "text": "Section 2B - RepoClear Service",
+     "text": "Section 2B - RepoClear Service (PDF)",
      "filename": "section-2b-repoclear-service.pdf",
      "date": "13 February 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-2c-swapclear-service.pdf",
-     "text": "Section 2C - SwapClear Service",
+     "text": "Section 2C - SwapClear Service (PDF)",
      "filename": "section-2c-swapclear-service.pdf",
      "date": "12 June 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-2d-equityclear-service.pdf",
-     "text": "Section 2D - EquityClear Service",
+     "text": "Section 2D - EquityClear Service (PDF)",
      "filename": "section-2d-equityclear-service.pdf",
-     "date": "28 September 2026"
+     "date": "30 November 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-2i-forexclear-service.pdf",
-     "text": "Section 2I - ForexClear Service",
+     "text": "Section 2I - ForexClear Service (PDF)",
      "filename": "section-2i-forexclear-service.pdf",
      "date": "17 November 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-2j-listed-interest-rates-service.pdf",
-     "text": "Section 2J - Listed Interest Rates Service",
+     "text": "Section 2J - Listed Interest Rates Service (PDF)",
      "filename": "section-2j-listed-interest-rates-service.pdf",
      "date": "30 June 2025"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-3-financial-transactions.pdf",
-     "text": "Section 3 - Financial Transactions",
+     "text": "Section 3 - Financial Transactions (PDF)",
      "filename": "section-3-financial-transactions.pdf",
      "date": "6 March 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-4-collateral.pdf",
-     "text": "Section 4 - Collateral",
+     "text": "Section 4 - Collateral (PDF)",
      "filename": "section-4-collateral.pdf",
      "date": "20 July 2026"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-5-disciplinary-proceedings.pdf",
-     "text": "Section 5 - Disciplinary Proceedings",
+     "text": "Section 5 - Disciplinary Proceedings (PDF)",
      "filename": "section-5-disciplinary-proceedings.pdf",
      "date": "12 November 2020"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-6-business-continuity.pdf",
-     "text": "Section 6 - Business Continuity",
+     "text": "Section 6 - Business Continuity (PDF)",
      "filename": "section-6-business-continuity.pdf",
      "date": "30 June 2025"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-7-appeal-procedures.pdf",
-     "text": "Section 7 - Appeal Procedures",
+     "text": "Section 7 - Appeal Procedures (PDF)",
      "filename": "section-7-appeal-procedures.pdf",
      "date": "12 November 2020"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/section-8-complaints.pdf",
-     "text": "Section 8 - Complaints",
+     "text": "Section 8 - Complaints (PDF)",
      "filename": "section-8-complaints.pdf",
      "date": "7 February 2022"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/settlement-finality-regulations.pdf",
-     "text": "Settlement Finality Regulations",
+     "text": "Settlement Finality Regulations (PDF)",
      "filename": "settlement-finality-regulations.pdf",
      "date": "21 July 2025"
     },
     {
      "url": "https://www.lseg.com/content/dam/post-trade/en_us/documents/lch/rulebooks/lch-ltd/sponsored-clearing-procedures.pdf",
-     "text": "Sponsored Clearing Procedures",
+     "text": "Sponsored Clearing Procedures (PDF)",
      "filename": "sponsored-clearing-procedures.pdf",
      "date": "10 September 2026"
     }
    ],
    "doc_count": 24,
-   "latest_doc_date": "17 November 2026",
-   "change_detected_at": "2026-11-17T15:31:20+00:00"
+   "latest_doc_date": "30 November 2026",
+   "change_detected_at": "2026-11-30T18:25:16+00:00"
   },
   {
    "id": "LCH_SA_INDEX",
@@ -184,7 +190,7 @@
    "label": "LCH SA Rulebook Index",
    "url": "https://www.lseg.com/en/post-trade/clearing/clearing-resources/rulebooks/lch-sa",
    "method": "published_dates",
-   "checked_at": "2026-11-29T15:05:34+00:00",
+   "checked_at": "2026-11-30T18:25:16+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -193,7 +199,7 @@
     "status": 200,
     "etag": "",
     "last_modified": "",
-    "content_length": 227683,
+    "content_length": 227747,
     "content_type": "text/html",
     "final_url": "https://www.lseg.com/en/post-trade/clearing/clearing-resources/rulebooks/lch-sa"
    },
@@ -300,7 +306,7 @@
    "label": "CME Securities Clearing Rulebook Page",
    "url": "https://www.cmegroup.com/rulebook/cmesc/",
    "method": "link_manifest",
-   "checked_at": "2026-11-29T15:05:34+00:00",
+   "checked_at": "2026-11-30T18:25:16+00:00",
    "ok": false,
    "changed": false,
    "changes": [],
@@ -314,7 +320,7 @@
    "label": "CME Securities Clearing Rulebook (PDF)",
    "url": "https://www.cmegroup.com/rulebook/CMESC/CMESC%20Rulebook.pdf",
    "method": "content_hash",
-   "checked_at": "2026-11-29T15:05:34+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": false,
    "changed": false,
    "changes": [],
@@ -328,7 +334,7 @@
    "label": "CME Rule Filings",
    "url": "https://www.cmegroup.com/market-regulation/rule-filings.html",
    "method": "link_manifest",
-   "checked_at": "2026-11-29T15:05:34+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": false,
    "changed": false,
    "changes": [],
@@ -342,7 +348,7 @@
    "label": "ICE Clear Europe Clearing Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/clear_europe/rulebooks/rules/Clearing_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-11-29T15:05:34+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -370,7 +376,7 @@
    "label": "ICE Clear Credit Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/clear_credit/ICE_Clear_Credit_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-11-29T15:05:35+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -398,7 +404,7 @@
    "label": "ICE Clear Credit Treasury Clearing Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/clear_credit/ICE_Clear_Credit_Treasury_Clearing_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-11-29T15:05:35+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -426,7 +432,7 @@
    "label": "ICE Clear US Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/rulebooks/clear/ICE_Clear_US_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-11-29T15:05:35+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -455,7 +461,7 @@
    "label": "ICE Clear Europe Regulation Page",
    "url": "https://www.ice.com/clear-europe/regulation",
    "method": "link_manifest",
-   "checked_at": "2026-11-29T15:05:36+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -463,7 +469,7 @@
    "http": {
     "status": 200,
     "etag": "",
-    "last_modified": "Wed, 25 Nov 2026 13:30:19 GMT",
+    "last_modified": "Thu, 19 Nov 2026 23:27:53 GMT",
     "content_length": 263101,
     "content_type": "text/html",
     "final_url": "https://www.ice.com/clear-europe/regulation"
@@ -661,7 +667,7 @@
    "label": "ICE Clear Credit Regulation Page",
    "url": "https://www.ice.com/clear-credit/regulation",
    "method": "link_manifest",
-   "checked_at": "2026-11-29T15:05:36+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -669,7 +675,7 @@
    "http": {
     "status": 200,
     "etag": "",
-    "last_modified": "Thu, 26 Nov 2026 11:40:56 GMT",
+    "last_modified": "Wed, 25 Nov 2026 11:55:15 GMT",
     "content_length": 149512,
     "content_type": "text/html",
     "final_url": "https://www.ice.com/clear-credit/regulation"
@@ -765,7 +771,7 @@
    "label": "ICE Clear US Regulation Page",
    "url": "https://www.ice.com/clear-us/regulation",
    "method": "link_manifest",
-   "checked_at": "2026-11-29T15:05:36+00:00",
+   "checked_at": "2026-11-30T18:25:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -773,7 +779,7 @@
    "http": {
     "status": 200,
     "etag": "",
-    "last_modified": "Thu, 26 Nov 2026 21:23:33 GMT",
+    "last_modified": "Fri, 20 Nov 2026 01:21:50 GMT",
     "content_length": 123285,
     "content_type": "text/html",
     "final_url": "https://www.ice.com/clear-us/regulation"
