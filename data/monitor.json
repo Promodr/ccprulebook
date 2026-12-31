@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T13:41:55+00:00",
+ "generated_at": "2026-12-31T13:55:19+00:00",
  "summary": {
   "sources": 12,
-  "changed": 0,
+  "changed": 1,
   "broken": 0,
-  "healthy": 12
+  "healthy": 11
  },
  "sources": [
   {
@@ -14,7 +14,7 @@
    "label": "LCH Limited Rulebook Index",
    "url": "https://www.lseg.com/en/post-trade/clearing/clearing-resources/rulebooks/lch-limited",
    "method": "published_dates",
-   "checked_at": "2026-12-30T13:41:53+00:00",
+   "checked_at": "2026-12-31T13:55:16+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -184,7 +184,7 @@
    "label": "LCH SA Rulebook Index",
    "url": "https://www.lseg.com/en/post-trade/clearing/clearing-resources/rulebooks/lch-sa",
    "method": "published_dates",
-   "checked_at": "2026-12-30T13:41:53+00:00",
+   "checked_at": "2026-12-31T13:55:16+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -300,7 +300,7 @@
    "label": "CME Securities Clearing Rulebook Page",
    "url": "https://www.cmegroup.com/rulebook/cmesc/",
    "method": "link_manifest",
-   "checked_at": "2026-12-30T13:41:53+00:00",
+   "checked_at": "2026-12-31T13:55:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -309,7 +309,7 @@
     "status": 200,
     "etag": "",
     "last_modified": "",
-    "content_length": 158150,
+    "content_length": 158153,
     "content_type": "text/html",
     "final_url": "https://www.cmegroup.com/rulebook/cmesc/"
    },
@@ -362,7 +362,7 @@
    "label": "CME Securities Clearing Rulebook (PDF)",
    "url": "https://www.cmegroup.com/rulebook/CMESC/CMESC%20Rulebook.pdf",
    "method": "content_hash",
-   "checked_at": "2026-12-30T13:41:54+00:00",
+   "checked_at": "2026-12-31T13:55:17+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -390,16 +390,27 @@
    "label": "CME Rule Filings",
    "url": "https://www.cmegroup.com/market-regulation/rule-filings.html",
    "method": "link_manifest",
-   "checked_at": "2026-12-30T13:41:54+00:00",
+   "checked_at": "2026-12-31T13:55:18+00:00",
    "ok": true,
-   "changed": false,
-   "changes": [],
+   "changed": true,
+   "changes": [
+    {
+     "kind": "added",
+     "detail": "New document: 2027",
+     "url": "https://www.cmegroup.com/market-regulation/rule-filings/2027/cftc-rule-filings-2027.pdf"
+    },
+    {
+     "kind": "added",
+     "detail": "New document: 2027",
+     "url": "https://www.cmegroup.com/market-regulation/rule-filings/2027/sec-rule-filings-2027.pdf"
+    }
+   ],
    "error": "",
    "http": {
     "status": 200,
     "etag": "",
     "last_modified": "",
-    "content_length": 183778,
+    "content_length": 184673,
     "content_type": "text/html",
     "final_url": "https://www.cmegroup.com/market-regulation/rule-filings.html"
    },
@@ -553,11 +564,23 @@
      "text": "2026",
      "filename": "cftc-rule-filings-2026.pdf",
      "date": ""
+    },
+    {
+     "url": "https://www.cmegroup.com/market-regulation/rule-filings/2027/cftc-rule-filings-2027.pdf",
+     "text": "2027",
+     "filename": "cftc-rule-filings-2027.pdf",
+     "date": ""
+    },
+    {
+     "url": "https://www.cmegroup.com/market-regulation/rule-filings/2027/sec-rule-filings-2027.pdf",
+     "text": "2027",
+     "filename": "sec-rule-filings-2027.pdf",
+     "date": ""
     }
    ],
-   "doc_count": 25,
+   "doc_count": 27,
    "latest_doc_date": "",
-   "change_detected_at": ""
+   "change_detected_at": "2026-12-31T13:55:18+00:00"
   },
   {
    "id": "ICE_EU_PDF",
@@ -566,7 +589,7 @@
    "label": "ICE Clear Europe Clearing Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/clear_europe/rulebooks/rules/Clearing_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-12-30T13:41:54+00:00",
+   "checked_at": "2026-12-31T13:55:18+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -594,7 +617,7 @@
    "label": "ICE Clear Credit Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/clear_credit/ICE_Clear_Credit_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-12-30T13:41:54+00:00",
+   "checked_at": "2026-12-31T13:55:18+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -622,7 +645,7 @@
    "label": "ICE Clear Credit Treasury Clearing Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/clear_credit/ICE_Clear_Credit_Treasury_Clearing_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-12-30T13:41:54+00:00",
+   "checked_at": "2026-12-31T13:55:18+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -650,7 +673,7 @@
    "label": "ICE Clear US Rules (PDF)",
    "url": "https://www.ice.com/publicdocs/rulebooks/clear/ICE_Clear_US_Rules.pdf",
    "method": "content_hash",
-   "checked_at": "2026-12-30T13:41:54+00:00",
+   "checked_at": "2026-12-31T13:55:18+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -679,7 +702,7 @@
    "label": "ICE Clear Europe Regulation Page",
    "url": "https://www.ice.com/clear-europe/regulation",
    "method": "link_manifest",
-   "checked_at": "2026-12-30T13:41:54+00:00",
+   "checked_at": "2026-12-31T13:55:19+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -687,7 +710,7 @@
    "http": {
     "status": 200,
     "etag": "",
-    "last_modified": "Thu, 10 Dec 2026 23:16:00 GMT",
+    "last_modified": "Fri, 11 Dec 2026 01:02:03 GMT",
     "content_length": 227429,
     "content_type": "text/html",
     "final_url": "https://www.ice.com/clear-europe/regulation"
@@ -885,7 +908,7 @@
    "label": "ICE Clear Credit Regulation Page",
    "url": "https://www.ice.com/clear-credit/regulation",
    "method": "link_manifest",
-   "checked_at": "2026-12-30T13:41:55+00:00",
+   "checked_at": "2026-12-31T13:55:19+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -893,7 +916,7 @@
    "http": {
     "status": 200,
     "etag": "",
-    "last_modified": "Fri, 11 Dec 2026 03:57:14 GMT",
+    "last_modified": "Thu, 10 Dec 2026 23:00:33 GMT",
     "content_length": 136799,
     "content_type": "text/html",
     "final_url": "https://www.ice.com/clear-credit/regulation"
@@ -989,7 +1012,7 @@
    "label": "ICE Clear US Regulation Page",
    "url": "https://www.ice.com/clear-us/regulation",
    "method": "link_manifest",
-   "checked_at": "2026-12-30T13:41:55+00:00",
+   "checked_at": "2026-12-31T13:55:19+00:00",
    "ok": true,
    "changed": false,
    "changes": [],
@@ -997,7 +1020,7 @@
    "http": {
     "status": 200,
     "etag": "",
-    "last_modified": "Fri, 11 Dec 2026 03:24:58 GMT",
+    "last_modified": "Fri, 11 Dec 2026 06:44:14 GMT",
     "content_length": 121513,
     "content_type": "text/html",
     "final_url": "https://www.ice.com/clear-us/regulation"
